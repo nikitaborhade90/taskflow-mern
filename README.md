@@ -138,7 +138,7 @@ The dashboard below uses the optional sample tasks.
 
 ## AI development experience
 
-Code0 is the Frigga CodeZero VS Code extension. The assessment requires 3–5 genuine activities. **Complete the activity record in [docs/code0-activities.md](docs/code0-activities.md) after using the extension**, then summarize your actual results here. The current implementation was developed with Codex assistance. Code0 activity has not yet been verified.
+The application was developed with Codex assistance. Code0 (CodeZero) was then used in VS Code for four read-only reviews covering API errors, React form accessibility, MongoDB updates and test coverage. The reviews helped identify a whitespace-only form limitation and prompted checks of suggestions that were already covered in the code. Codex assisted with operating CodeZero and verifying its feedback. See [the activity record](docs/code0-activities.md) for the prompts, verification and outcomes.
 
 ## Known limitations
 
