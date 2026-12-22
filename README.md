@@ -134,7 +134,7 @@ The integration test creates a uniquely named test database and drops that datab
 
 The dashboard below uses the optional sample tasks.
 
-![TaskFlow board with six sample tasks](docs/screenshots/task-board.png)
+![TaskFlow board with six sample tasks](task-board.png)
 
 ## AI development experience
 
@@ -145,3 +145,4 @@ Code0 is the Frigga CodeZero VS Code extension. The assessment requires 3–5 ge
 - This is a single shared workspace without accounts or access control. Run it locally or add authentication and authorization before exposing it publicly.
 - The API returns all tasks and does not paginate.
 - The built client is a static artifact. Hosting it in production requires a static host or web server configured to route `/api` to the API.
+
